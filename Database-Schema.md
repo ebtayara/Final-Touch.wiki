@@ -4,7 +4,7 @@
 | ------------------------------ | --------- | ------------------------- |
 | id                             | integer   | not null, primary key     |
 | full_name                      | varchar    | not null,                 |
-| username                       | varchar     | not null,                 |
+| username                       | varchar     | not null, unique                |
 | email                          | varchar     | not null, unique |
 | hashedPassword                 | varchar     | not null,                 |
 | created_at                     | timestamp  | not null                  |
