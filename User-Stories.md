@@ -39,19 +39,10 @@
 **Book an Appointment**
 
 - As a logged in user, I want to be able to create, edit and delete an appointment.
-    - When I'm on the `/about-us` page:
+    - When I'm on the `/car-detailing` page:
         - I can fill out a form for a new appointment.
         - I can edit and delete said appointment.
 
-## **Custom Service**
-
-**Create a Service**
-
-- As a logged in user, I want to be able to create, edit and delete a service.
-    - When I'm on the `/custom-service` page:
-        - I can select a service from a dropdown menu.
-        - I can edit and delete said service after its creation.
-            
 ## **Reviews**
 
 **Create a Review**
@@ -61,11 +52,20 @@
         - I can post a review about my experience.
         - I can edit and delete said review after the fact.
 
+## **Custom Service**
+
+**Create a Service**
+
+- As a logged in user, I want to be able to create, edit and delete a service.
+    - When I'm on the `/custom-service` page:
+        - I can select a service from a dropdown menu.
+        - I can edit and delete said service after its creation.
+
 ## **Search**
 
-**Search for Appointments/Services**
+**Search for Services**
 
-- As a logged in user, I want to be able to search for my upcoming and maybe even previous appointments or services.
+- As a logged in user, I want to be able to search for available services.
     - When I'm on any page:
         - I can input what I'm looking for in the search bar.
         - I can be redirected to the page with my selection on click.
