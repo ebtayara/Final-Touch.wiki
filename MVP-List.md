@@ -16,5 +16,4 @@
 - Logged in users can edit and delete their reviews.
 
 ***6. Search***
-- Logged in users can retrieve their appointments.
-- Logged in users can retrieve their custom service. 
+- Logged in users can use the search bar to look up/navigate to a specific service.
